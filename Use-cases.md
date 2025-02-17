@@ -8,11 +8,11 @@
 The card PIN code has not been validated.
 
 ### * Description
-Help the customer unlock the card by entering a valid PIN code.
+Help the customer access the account by entering a valid PIN code.
 
 ### * Base case
 Starts when : 
-- Step 1 : The customer enter his PIN code
+- Step 1 : The customer enters his PIN code
 
 ### * Extention
 - **Enter PIN code** : if the pin is not valid ,the system prompt the customer to try again.
