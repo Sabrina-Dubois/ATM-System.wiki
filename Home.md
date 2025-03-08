@@ -1,19 +1,20 @@
-# Welcome to the ATM-System wiki!
+# 🏧 ATM-System wiki!
 
 ## 📌 Description
 
 This project simulates an ATM (Automated Teller Machine).
 It allows users to : 
-- Validat a PIN code
-- Withdraw money
-- Check their account balance
+- 🔑 Validat a PIN code
+- 💵 Withdraw money
+- 📊 Check their account balance
 
 ---
 
 ## 🛠️ Technologies used : 
-- **Java 17+** : programming language
-- **Java.util.Scanner** : To handle inputs and outputs
-- **No external librairies or framework** : Pure Java
+- **☕ Java 17+** : programming language
+- **⌨️ Java.util.Scanner** : To handle inputs and outputs
+- **🚫 No external librairies or framework** : Pure Java
+- **📂 Files `.cvs`** : to simulated the bank
 
 ---
 
