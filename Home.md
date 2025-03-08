@@ -12,7 +12,7 @@ It allows users to :
 
 ## 🛠️ Technologies used : 
 - **☕ Java 17+** : programming language
-- **⌨️ Java.util.Scanner** : To handle inputs and outputs
+- **⌨️ `Java.util.Scanner`** : To handle inputs and outputs
 - **🚫 No external librairies or framework** : Pure Java
 - **📂 Files `.cvs`** : to simulated the bank
 
