@@ -1,5 +1,7 @@
 # 🏧 ATM-System wiki!
 
+---
+
 ## 📌 Description
 
 This project simulates an ATM (Automated Teller Machine).
