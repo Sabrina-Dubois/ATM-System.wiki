@@ -28,15 +28,16 @@
 - **Customer**
 
 ### PRECONDITIONS
-- ✅ The card is inserted
-- ✅
-- ✅
+- ✅ The customer is authenticated with a valid PIN ccode
+- ✅ The ATM has sufficient funds
  
 ### DESCRIPTION
-This use case allows the user to validate their PIN code.
+Help customer choose the amount to be withdraw.
 
 ### BASE CASE
-1. The customer enter his PIN code
+1. The customer selects the cash withdrawal option
+2. The customer enters an amount to be wi
+
 
 ### EXTENSIONS
 
